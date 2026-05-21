@@ -1,0 +1,8 @@
+{
+  "name": "Rift - Next Gen Communication",
+  "description": "Yüksek performanslı, estetik odaklı, gerçek zamanlı ses ve video iletişim platformu.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

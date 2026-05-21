@@ -1,0 +1,112 @@
+/* Tailwind CSS v4 */
+@import "tailwindcss";
+
+/* 
+ * Tailwind v4 uses CSS-based configuration
+ * All custom theme values are defined in index.html via CSS variables
+ */
+
+@theme {
+    /* Colors from CSS variables */
+    --color-background: hsl(var(--background));
+    --color-surface: hsl(var(--surface));
+    --color-surface-elevated: hsl(var(--surface-elevated));
+    --color-surface-hover: hsl(var(--surface-hover));
+
+    --color-primary: hsl(var(--primary));
+    --color-primary-hover: hsl(var(--primary-hover));
+    --color-primary-active: hsl(var(--primary-active));
+    --color-primary-muted: hsl(var(--primary-muted));
+
+    --color-accent: hsl(var(--accent));
+    --color-accent-hover: hsl(var(--accent-hover));
+
+    --color-foreground: hsl(var(--foreground));
+    --color-foreground-secondary: hsl(var(--foreground-secondary));
+    --color-foreground-muted: hsl(var(--foreground-muted));
+    --color-foreground-faint: hsl(var(--foreground-faint));
+
+    --color-success: hsl(var(--success));
+    --color-success-muted: hsl(var(--success-muted));
+    --color-warning: hsl(var(--warning));
+    --color-warning-muted: hsl(var(--warning-muted));
+    --color-danger: hsl(var(--danger));
+    --color-danger-muted: hsl(var(--danger-muted));
+    --color-info: hsl(var(--info));
+
+    /* Font families */
+    --font-family-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-family-mono: 'JetBrains Mono', monospace;
+
+    /* Border radius (Discord-tier: sharper) */
+    --radius-sm: 4px;
+    --radius-md: 6px;
+    --radius-lg: 8px;
+    --radius-xl: 12px;
+}
+
+/* Custom Scrollbar Styles */
+.custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--foreground-faint) / 0.3) transparent;
+    -webkit-overflow-scrolling: touch;
+    /* Smooth scroll on iOS */
+    scroll-behavior: smooth;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+    margin: 4px 0;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: hsl(var(--foreground-faint) / 0.4);
+    border-radius: 999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--foreground-faint) / 0.6);
+    border: 2px solid transparent;
+    background-clip: content-box;
+}
+
+/* Hide scrollbar but allow scrolling */
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+/* Force scroll on touch devices */
+.touch-scroll {
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-y;
+    overscroll-behavior: contain;
+}
+
+/* Ensure overflow containers work properly */
+.overflow-y-auto {
+    overflow-y: auto !important;
+}
+
+.overflow-y-scroll {
+    overflow-y: scroll !important;
+}
+
+/* Glass panel utility */
+.glass-panel {
+    background: hsl(var(--surface) / 0.8);
+    backdrop-filter: blur(20px);
+    border: 1px solid hsl(var(--foreground) / 0.05);
+}

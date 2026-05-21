@@ -1,0 +1,362 @@
+bolum,bilgi1,bilgi2,bilgi3
+01_TABLOLAR,achievement_rewards,,
+01_TABLOLAR,audit_logs,,
+01_TABLOLAR,automod_rules,,
+01_TABLOLAR,avatar_effects,,
+01_TABLOLAR,badges,,
+01_TABLOLAR,banned_users,,
+01_TABLOLAR,banners,,
+01_TABLOLAR,bookmarks,,
+01_TABLOLAR,card_effects,,
+01_TABLOLAR,categories,,
+01_TABLOLAR,channels,,
+01_TABLOLAR,coin_packages,,
+01_TABLOLAR,coin_transactions,,
+01_TABLOLAR,cosmetic_fusion_recipes,,
+01_TABLOLAR,cosmetic_gifts,,
+01_TABLOLAR,cosmetic_likes,,
+01_TABLOLAR,cosmetic_reviews,,
+01_TABLOLAR,cosmetics,,
+01_TABLOLAR,custom_emojis,,
+01_TABLOLAR,daily_rewards,,
+01_TABLOLAR,dm_channels,,
+01_TABLOLAR,dm_participants,,
+01_TABLOLAR,event_participation,,
+01_TABLOLAR,events,,
+01_TABLOLAR,friendships,,
+01_TABLOLAR,fusion_catalysts,,
+01_TABLOLAR,global_achievements,,
+01_TABLOLAR,invites,,
+01_TABLOLAR,leaderboard_categories,,
+01_TABLOLAR,leaderboard_entries,,
+01_TABLOLAR,membership_history,,
+01_TABLOLAR,messages,,
+01_TABLOLAR,mystery_boxes,,
+01_TABLOLAR,name_effects,,
+01_TABLOLAR,notifications,,
+01_TABLOLAR,outfit_likes,,
+01_TABLOLAR,profile_frames,,
+01_TABLOLAR,profile_music,,
+01_TABLOLAR,profiles,,
+01_TABLOLAR,reactions,,
+01_TABLOLAR,reports,,
+01_TABLOLAR,roles,,
+01_TABLOLAR,season_missions,,
+01_TABLOLAR,seasons,,
+01_TABLOLAR,server_members,,
+01_TABLOLAR,servers,,
+01_TABLOLAR,shop_items,,
+01_TABLOLAR,store_featured,,
+01_TABLOLAR,system_config,,
+01_TABLOLAR,threads,,
+01_TABLOLAR,titles,,
+01_TABLOLAR,trade_listings,,
+01_TABLOLAR,trade_offers,,
+01_TABLOLAR,upgrade_materials,,
+01_TABLOLAR,user_badges,,
+01_TABLOLAR,user_daily_rewards,,
+01_TABLOLAR,user_equipped_cosmetics,,
+01_TABLOLAR,user_fusion_history,,
+01_TABLOLAR,user_inventory,,
+01_TABLOLAR,user_materials,,
+01_TABLOLAR,user_mission_progress,,
+01_TABLOLAR,user_mystery_box_history,,
+01_TABLOLAR,user_outfits,,
+01_TABLOLAR,user_season_progress,,
+01_TABLOLAR,user_wheel_history,,
+01_TABLOLAR,user_wheel_status,,
+01_TABLOLAR,user_xp,,
+01_TABLOLAR,voice_participants,,
+01_TABLOLAR,webhooks,,
+01_TABLOLAR,wheel_rewards,,
+02_KRITIK_KONTROL,channels,VAR,
+02_KRITIK_KONTROL,cosmetic_fusion_recipes,VAR,
+02_KRITIK_KONTROL,cosmetics,VAR,
+02_KRITIK_KONTROL,dm_channels,VAR,
+02_KRITIK_KONTROL,dm_participants,VAR,
+02_KRITIK_KONTROL,friendships,VAR,
+02_KRITIK_KONTROL,fusion_catalysts,VAR,
+02_KRITIK_KONTROL,leaderboard_categories,VAR,
+02_KRITIK_KONTROL,messages,VAR,
+02_KRITIK_KONTROL,mystery_boxes,VAR,
+02_KRITIK_KONTROL,profiles,VAR,
+02_KRITIK_KONTROL,seasons,VAR,
+02_KRITIK_KONTROL,server_members,VAR,
+02_KRITIK_KONTROL,servers,VAR,
+02_KRITIK_KONTROL,trade_listings,VAR,
+02_KRITIK_KONTROL,upgrade_materials,VAR,
+02_KRITIK_KONTROL,user_equipped_cosmetics,VAR,
+02_KRITIK_KONTROL,user_inventory,VAR,
+02_KRITIK_KONTROL,user_season_progress,VAR,
+02_KRITIK_KONTROL,wheel_rewards,VAR,
+03_RLS_DURUM,achievement_rewards,RLS_ACIK,
+03_RLS_DURUM,audit_logs,RLS_ACIK,
+03_RLS_DURUM,automod_rules,RLS_ACIK,
+03_RLS_DURUM,avatar_effects,RLS_ACIK,
+03_RLS_DURUM,badges,RLS_ACIK,
+03_RLS_DURUM,banned_users,RLS_ACIK,
+03_RLS_DURUM,banners,RLS_ACIK,
+03_RLS_DURUM,bookmarks,RLS_ACIK,
+03_RLS_DURUM,card_effects,RLS_ACIK,
+03_RLS_DURUM,categories,RLS_ACIK,
+03_RLS_DURUM,channels,RLS_ACIK,
+03_RLS_DURUM,coin_packages,RLS_ACIK,
+03_RLS_DURUM,coin_transactions,RLS_ACIK,
+03_RLS_DURUM,cosmetic_fusion_recipes,RLS_ACIK,
+03_RLS_DURUM,cosmetic_gifts,RLS_ACIK,
+03_RLS_DURUM,cosmetic_likes,RLS_ACIK,
+03_RLS_DURUM,cosmetic_reviews,RLS_KAPALI,
+03_RLS_DURUM,cosmetics,RLS_ACIK,
+03_RLS_DURUM,custom_emojis,RLS_ACIK,
+03_RLS_DURUM,daily_rewards,RLS_ACIK,
+03_RLS_DURUM,dm_channels,RLS_ACIK,
+03_RLS_DURUM,dm_participants,RLS_ACIK,
+03_RLS_DURUM,event_participation,RLS_ACIK,
+03_RLS_DURUM,events,RLS_ACIK,
+03_RLS_DURUM,friendships,RLS_ACIK,
+03_RLS_DURUM,fusion_catalysts,RLS_KAPALI,
+03_RLS_DURUM,global_achievements,RLS_ACIK,
+03_RLS_DURUM,invites,RLS_ACIK,
+03_RLS_DURUM,leaderboard_categories,RLS_KAPALI,
+03_RLS_DURUM,leaderboard_entries,RLS_ACIK,
+03_RLS_DURUM,membership_history,RLS_ACIK,
+03_RLS_DURUM,messages,RLS_ACIK,
+03_RLS_DURUM,mystery_boxes,RLS_ACIK,
+03_RLS_DURUM,name_effects,RLS_ACIK,
+03_RLS_DURUM,notifications,RLS_KAPALI,
+03_RLS_DURUM,outfit_likes,RLS_KAPALI,
+03_RLS_DURUM,profile_frames,RLS_ACIK,
+03_RLS_DURUM,profile_music,RLS_KAPALI,
+03_RLS_DURUM,profiles,RLS_ACIK,
+03_RLS_DURUM,reactions,RLS_ACIK,
+03_RLS_DURUM,reports,RLS_ACIK,
+03_RLS_DURUM,roles,RLS_ACIK,
+03_RLS_DURUM,season_missions,RLS_KAPALI,
+03_RLS_DURUM,seasons,RLS_ACIK,
+03_RLS_DURUM,server_members,RLS_ACIK,
+03_RLS_DURUM,servers,RLS_ACIK,
+03_RLS_DURUM,shop_items,RLS_ACIK,
+03_RLS_DURUM,store_featured,RLS_ACIK,
+03_RLS_DURUM,system_config,RLS_ACIK,
+03_RLS_DURUM,threads,RLS_ACIK,
+03_RLS_DURUM,titles,RLS_ACIK,
+03_RLS_DURUM,trade_listings,RLS_ACIK,
+03_RLS_DURUM,trade_offers,RLS_KAPALI,
+03_RLS_DURUM,upgrade_materials,RLS_KAPALI,
+03_RLS_DURUM,user_badges,RLS_ACIK,
+03_RLS_DURUM,user_daily_rewards,RLS_ACIK,
+03_RLS_DURUM,user_equipped_cosmetics,RLS_ACIK,
+03_RLS_DURUM,user_fusion_history,RLS_ACIK,
+03_RLS_DURUM,user_inventory,RLS_ACIK,
+03_RLS_DURUM,user_materials,RLS_ACIK,
+03_RLS_DURUM,user_mission_progress,RLS_KAPALI,
+03_RLS_DURUM,user_mystery_box_history,RLS_KAPALI,
+03_RLS_DURUM,user_outfits,RLS_ACIK,
+03_RLS_DURUM,user_season_progress,RLS_ACIK,
+03_RLS_DURUM,user_wheel_history,RLS_KAPALI,
+03_RLS_DURUM,user_wheel_status,RLS_ACIK,
+03_RLS_DURUM,user_xp,RLS_ACIK,
+03_RLS_DURUM,voice_participants,RLS_ACIK,
+03_RLS_DURUM,webhooks,RLS_KAPALI,
+03_RLS_DURUM,wheel_rewards,RLS_ACIK,
+04_KOLON_SAYISI,achievement_rewards,8,
+04_KOLON_SAYISI,audit_logs,9,
+04_KOLON_SAYISI,automod_rules,9,
+04_KOLON_SAYISI,avatar_effects,11,
+04_KOLON_SAYISI,badges,16,
+04_KOLON_SAYISI,banned_users,6,
+04_KOLON_SAYISI,banners,14,
+04_KOLON_SAYISI,bookmarks,4,
+04_KOLON_SAYISI,card_effects,20,
+04_KOLON_SAYISI,categories,5,
+04_KOLON_SAYISI,channels,11,
+04_KOLON_SAYISI,coin_packages,15,
+04_KOLON_SAYISI,coin_transactions,9,
+04_KOLON_SAYISI,cosmetic_fusion_recipes,14,
+04_KOLON_SAYISI,cosmetic_gifts,10,
+04_KOLON_SAYISI,cosmetic_likes,4,
+04_KOLON_SAYISI,cosmetic_reviews,6,
+04_KOLON_SAYISI,cosmetics,23,
+04_KOLON_SAYISI,custom_emojis,6,
+04_KOLON_SAYISI,daily_rewards,8,
+04_KOLON_SAYISI,dm_channels,3,
+04_KOLON_SAYISI,dm_participants,2,
+04_KOLON_SAYISI,event_participation,8,
+04_KOLON_SAYISI,events,13,
+04_KOLON_SAYISI,friends_view,8,
+04_KOLON_SAYISI,friendships,5,
+04_KOLON_SAYISI,fusion_catalysts,7,
+04_KOLON_SAYISI,global_achievements,10,
+04_KOLON_SAYISI,invites,7,
+04_KOLON_SAYISI,leaderboard_categories,11,
+04_KOLON_SAYISI,leaderboard_entries,8,
+04_KOLON_SAYISI,membership_history,8,
+04_KOLON_SAYISI,messages,13,
+04_KOLON_SAYISI,mystery_boxes,16,
+04_KOLON_SAYISI,name_effects,14,
+04_KOLON_SAYISI,notifications,9,
+04_KOLON_SAYISI,outfit_likes,4,
+04_KOLON_SAYISI,profile_frames,21,
+04_KOLON_SAYISI,profile_music,11,
+04_KOLON_SAYISI,profiles,24,
+04_KOLON_SAYISI,reactions,6,
+04_KOLON_SAYISI,reports,10,
+04_KOLON_SAYISI,roles,8,
+04_KOLON_SAYISI,season_missions,11,
+04_KOLON_SAYISI,seasons,17,
+04_KOLON_SAYISI,server_members,7,
+04_KOLON_SAYISI,servers,7,
+04_KOLON_SAYISI,shop_items,10,
+04_KOLON_SAYISI,store_featured,10,
+04_KOLON_SAYISI,system_config,3,
+04_KOLON_SAYISI,threads,11,
+04_KOLON_SAYISI,titles,10,
+04_KOLON_SAYISI,trade_listings,13,
+04_KOLON_SAYISI,trade_offers,8,
+04_KOLON_SAYISI,upgrade_materials,8,
+04_KOLON_SAYISI,user_badges,6,
+04_KOLON_SAYISI,user_daily_rewards,7,
+04_KOLON_SAYISI,user_equipped_cosmetics,15,
+04_KOLON_SAYISI,user_fusion_history,8,
+04_KOLON_SAYISI,user_inventory,14,
+04_KOLON_SAYISI,user_materials,4,
+04_KOLON_SAYISI,user_mission_progress,7,
+04_KOLON_SAYISI,user_mystery_box_history,7,
+04_KOLON_SAYISI,user_outfits,13,
+04_KOLON_SAYISI,user_season_progress,8,
+04_KOLON_SAYISI,user_wheel_history,6,
+04_KOLON_SAYISI,user_wheel_status,6,
+04_KOLON_SAYISI,user_xp,6,
+04_KOLON_SAYISI,voice_participants,8,
+04_KOLON_SAYISI,webhooks,6,
+04_KOLON_SAYISI,wheel_rewards,11,
+05_RLS_POLICY,achievement_rewards,Achievement rewards are viewable by everyone,SELECT
+05_RLS_POLICY,audit_logs,audit_logs_all,ALL
+05_RLS_POLICY,automod_rules,automod_rules_all,ALL
+05_RLS_POLICY,avatar_effects,Avatar effects are viewable by everyone,SELECT
+05_RLS_POLICY,badges,Badges are viewable by everyone,SELECT
+05_RLS_POLICY,banned_users,banned_users_all,ALL
+05_RLS_POLICY,banners,Banners are viewable by everyone,SELECT
+05_RLS_POLICY,bookmarks,bookmarks_all,ALL
+05_RLS_POLICY,card_effects,Card effects are viewable by everyone,SELECT
+05_RLS_POLICY,categories,categories_all,ALL
+05_RLS_POLICY,channels,channels_select,SELECT
+05_RLS_POLICY,channels,Herkes kanalları görebilir,SELECT
+05_RLS_POLICY,channels,Giriş yapan kanal oluşturabilir,INSERT
+05_RLS_POLICY,channels,channels_insert,INSERT
+05_RLS_POLICY,channels,channels_update,UPDATE
+05_RLS_POLICY,channels,channels_delete,DELETE
+05_RLS_POLICY,channels,channels_all_fix,ALL
+05_RLS_POLICY,coin_packages,Coin packages are viewable by everyone,SELECT
+05_RLS_POLICY,coin_transactions,Users can view own transactions,SELECT
+05_RLS_POLICY,coin_transactions,Users can create own transactions,INSERT
+05_RLS_POLICY,cosmetic_fusion_recipes,Fusion recipes are viewable by everyone,SELECT
+05_RLS_POLICY,cosmetic_gifts,Users can view gifts they sent or received,SELECT
+05_RLS_POLICY,cosmetic_likes,Users can manage own likes,ALL
+05_RLS_POLICY,cosmetic_likes,Cosmetic likes viewable by everyone,SELECT
+05_RLS_POLICY,cosmetics,Cosmetics are viewable by everyone,SELECT
+05_RLS_POLICY,custom_emojis,custom_emojis_all,ALL
+05_RLS_POLICY,daily_rewards,Daily rewards are viewable by everyone,SELECT
+05_RLS_POLICY,dm_channels,DM oluşturma,INSERT
+05_RLS_POLICY,dm_channels,Users can view their DMs,SELECT
+05_RLS_POLICY,dm_channels,dm_channels_all,ALL
+05_RLS_POLICY,dm_channels,Katılımcılar DMlerini görebilir,SELECT
+05_RLS_POLICY,dm_channels,Users can create DMs,INSERT
+05_RLS_POLICY,dm_participants,dm_participants_all_fix,ALL
+05_RLS_POLICY,dm_participants,Users can view participants of their DMs,SELECT
+05_RLS_POLICY,dm_participants,DM katılımcısı ekleme,INSERT
+05_RLS_POLICY,dm_participants,Katılımcılar DM detayı görebilir,SELECT
+05_RLS_POLICY,dm_participants,Users can add participants,INSERT
+05_RLS_POLICY,event_participation,Users can manage own event participation,ALL
+05_RLS_POLICY,events,Active events viewable by everyone,SELECT
+05_RLS_POLICY,friendships,Kullanıcılar kendi arkadaşlıklarını görür,SELECT
+05_RLS_POLICY,friendships,Arkadaş ekleme,INSERT
+05_RLS_POLICY,friendships,Arkadaşlık güncelleme,UPDATE
+05_RLS_POLICY,global_achievements,Admin All Achievements,ALL
+05_RLS_POLICY,global_achievements,Public Read Achievements,SELECT
+05_RLS_POLICY,invites,invites_select,SELECT
+05_RLS_POLICY,invites,Herkes davetleri okuyabilir,SELECT
+05_RLS_POLICY,invites,Üyeler davet oluşturabilir,INSERT
+05_RLS_POLICY,invites,invites_insert,INSERT
+05_RLS_POLICY,invites,invites_update,UPDATE
+05_RLS_POLICY,invites,invites_all_fix,ALL
+05_RLS_POLICY,leaderboard_entries,Leaderboard entries viewable by everyone,SELECT
+05_RLS_POLICY,membership_history,Users can view own membership history,SELECT
+05_RLS_POLICY,messages,Herkes mesajları görebilir,SELECT
+05_RLS_POLICY,messages,Giriş yapan mesaj atabilir,INSERT
+05_RLS_POLICY,mystery_boxes,Mystery boxes viewable by everyone,SELECT
+05_RLS_POLICY,name_effects,Name effects are viewable by everyone,SELECT
+05_RLS_POLICY,profile_frames,Profile frames are viewable by everyone,SELECT
+05_RLS_POLICY,profiles,Kullanıcılar kendi profilini güncelleyebilir,UPDATE
+05_RLS_POLICY,profiles,Herkes profilleri görebilir,SELECT
+05_RLS_POLICY,reactions,reactions_all,ALL
+05_RLS_POLICY,reports,reports_all,ALL
+05_RLS_POLICY,roles,roles_all,ALL
+05_RLS_POLICY,seasons,Seasons are viewable by everyone,SELECT
+05_RLS_POLICY,server_members,server_members_all_fix,ALL
+05_RLS_POLICY,server_members,Sunucuya katılma,INSERT
+05_RLS_POLICY,server_members,Sunucudan ayrılma,DELETE
+05_RLS_POLICY,server_members,server_members_update,UPDATE
+05_RLS_POLICY,server_members,server_members_insert,INSERT
+05_RLS_POLICY,server_members,server_members_select,SELECT
+05_RLS_POLICY,server_members,Üyeler kendi üyeliklerini görebilir,SELECT
+05_RLS_POLICY,servers,servers_select,SELECT
+05_RLS_POLICY,servers,servers_update,UPDATE
+05_RLS_POLICY,servers,Giriş yapan sunucu oluşturabilir,INSERT
+05_RLS_POLICY,servers,servers_all_fix,ALL
+05_RLS_POLICY,servers,Herkes sunucuları görebilir,SELECT
+05_RLS_POLICY,servers,servers_insert,INSERT
+05_RLS_POLICY,shop_items,Public Read Shop,SELECT
+05_RLS_POLICY,shop_items,Admin All Items,ALL
+05_RLS_POLICY,shop_items,Admin All Shop,ALL
+05_RLS_POLICY,shop_items,Public Read Items,SELECT
+05_RLS_POLICY,store_featured,Store featured is viewable by everyone,SELECT
+05_RLS_POLICY,system_config,Public Read Config,SELECT
+05_RLS_POLICY,system_config,Admin Write Config,UPDATE
+05_RLS_POLICY,threads,threads_all,ALL
+05_RLS_POLICY,titles,Titles are viewable by everyone,SELECT
+05_RLS_POLICY,trade_listings,Active listings visible to all,SELECT
+05_RLS_POLICY,trade_listings,Users can manage own listings,ALL
+05_RLS_POLICY,user_badges,Users can view own badges,SELECT
+05_RLS_POLICY,user_badges,Users can view displayed badges,SELECT
+05_RLS_POLICY,user_badges,Users can manage own badges,ALL
+05_RLS_POLICY,user_daily_rewards,Users can view own daily rewards,SELECT
+05_RLS_POLICY,user_daily_rewards,Users can manage own daily rewards,ALL
+05_RLS_POLICY,user_equipped_cosmetics,Users can view own equipped,SELECT
+05_RLS_POLICY,user_equipped_cosmetics,Users can view others equipped,SELECT
+05_RLS_POLICY,user_equipped_cosmetics,Users can manage own equipped,ALL
+05_RLS_POLICY,user_fusion_history,Users can view own fusion history,SELECT
+05_RLS_POLICY,user_inventory,Users can update own inventory,UPDATE
+05_RLS_POLICY,user_inventory,Users can view own inventory,SELECT
+05_RLS_POLICY,user_inventory,Users can insert to own inventory,INSERT
+05_RLS_POLICY,user_materials,Users can manage own materials,ALL
+05_RLS_POLICY,user_outfits,Public outfits viewable by everyone,SELECT
+05_RLS_POLICY,user_outfits,Users can manage own outfits,ALL
+05_RLS_POLICY,user_season_progress,Users can manage own season progress,ALL
+05_RLS_POLICY,user_wheel_status,Users can manage own wheel status,ALL
+05_RLS_POLICY,user_xp,user_xp_all,ALL
+05_RLS_POLICY,voice_participants,voice_participants_all,ALL
+05_RLS_POLICY,wheel_rewards,Wheel rewards viewable by everyone,SELECT
+06_STORAGE,chat-attachments,PUBLIC,
+07_REALTIME,friendships,,
+07_REALTIME,messages,,
+07_REALTIME,profiles,,
+07_REALTIME,server_members,,
+08_ENUMS,acquisition_method,"purchase, achievement, gift, admin, event, drop, daily_reward",
+08_ENUMS,coin_transaction_type,"purchase, spend, gift_received, gift_sent, refund, admin, achievement, daily_reward",
+08_ENUMS,cosmetic_level,"base, enhanced, superior, legendary, mythic",
+08_ENUMS,cosmetic_type,"profile_frame, banner, avatar_effect, name_effect, card_effect, chat_bubble, status_icon, emoji_pack, sound_pack, theme, title",
+08_ENUMS,membership_tier,"free, rift_plus, rift_pro, rift_ultimate",
+08_ENUMS,rarity_level,"common, uncommon, rare, epic, legendary, mythic, exclusive",
+08_ENUMS,rift_tier,"standard, plus, pro, ultra",
+09_FUNCTIONS,add_message_xp,trigger,
+09_FUNCTIONS,can_purchase_cosmetic,boolean,
+09_FUNCTIONS,claim_daily_reward,jsonb,
+09_FUNCTIONS,get_discounted_price,integer,
+09_FUNCTIONS,get_tier_discount,integer,
+09_FUNCTIONS,get_user_dm_ids,text,
+09_FUNCTIONS,handle_new_user,trigger,
+09_FUNCTIONS,increment_xp,void,
+09_FUNCTIONS,increment_xp,void,
+09_FUNCTIONS,purchase_cosmetic,jsonb,
+09_FUNCTIONS,update_dm_updated_at,trigger,

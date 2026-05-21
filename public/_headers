@@ -1,0 +1,38 @@
+# Cloudflare Pages Headers Configuration
+# https://developers.cloudflare.com/pages/configuration/headers/
+
+# Global Security Headers
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=*, microphone=*, geolocation=()
+
+# Main HTML - Always revalidate for fresh content
+/
+  Cache-Control: no-cache, must-revalidate
+/index.html
+  Cache-Control: no-cache, must-revalidate
+
+# Static assets with hashes - Long-term cache
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Service Worker - No cache (must always be fresh)
+/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+  Service-Worker-Allowed: /
+
+# PWA Manifest
+/manifest.webmanifest
+  Cache-Control: no-cache, must-revalidate
+  Content-Type: application/manifest+json
+
+# Fonts (if any)
+/*.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/*.woff
+  Cache-Control: public, max-age=31536000, immutable
+
+# WebSocket / Realtime connections (important for Supabase)
+# Note: These are handled by Supabase directly, but good to have

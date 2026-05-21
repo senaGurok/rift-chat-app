@@ -1,0 +1,21 @@
+{
+  "name": "Rift Communication",
+  "short_name": "Rift",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0c",
+  "theme_color": "#0a0a0c",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://api.dicebear.com/7.x/shapes/svg?seed=RiftIcon",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "https://api.dicebear.com/7.x/shapes/svg?seed=RiftIcon",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
